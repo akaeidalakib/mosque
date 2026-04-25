@@ -2,6 +2,7 @@ import { Inter } from 'next/font/google'
 import './globals.css'
 import Footer from '@/components/footer'
 import Header from '@/components/Header'
+import { Analytics } from '@vercel/analytics/next'
 
 import { Roboto } from 'next/font/google'
 const roboto = Roboto({
@@ -22,6 +23,7 @@ export default function RootLayout({ children }) {
         <Header />
         {children}
         <Footer />
+        <Analytics />
       </body>
     </html>
   )
